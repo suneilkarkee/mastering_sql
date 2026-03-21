@@ -22,3 +22,4 @@ CREATE TABLE employee (
     -- 7. Generated Column for Total Compensation
     total_compensation NUMERIC GENERATED ALWAYS AS (salary + bonus) STORED
 );
+print('Employee table created successfully with constraints and generated column.');
