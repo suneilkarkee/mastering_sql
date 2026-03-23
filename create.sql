@@ -10,7 +10,8 @@ CREATE TABLE employee (
     salary DECIMAL(10,2) CHECK (salary > 0),  
     bonus DECIMAL(10,2) DEFAULT 0,            
 
-    -- 4. Hire Date with Default
+    -- 4. Hire Date with Defaultfgf
+    -- test comment
     hire_date DATE DEFAULT CURRENT_DATE,      
 
     -- 5. Active Status with Default
